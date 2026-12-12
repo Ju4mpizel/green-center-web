@@ -11,7 +11,7 @@ const HERO_ITEMS = [
   {
     img: "/img/motos/moto-valkiria.webp",
     n: "Valkiria Eléctrica",
-    s: "2.000 W · hasta 70 km/h · 72V 32Ah",
+    s: "2.000 W · hasta 60 km/h · 72V 32Ah",
   },
   {
     img: "/img/bicicletas/bicimoto-tornado.webp",
